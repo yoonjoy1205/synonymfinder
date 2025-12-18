@@ -1,0 +1,6 @@
+# Minimal runtime requirements for running the app in this folder
+streamlit
+pandas
+spacy
+nltk
+# (optional) openai  # only required if you will enable live model calls
